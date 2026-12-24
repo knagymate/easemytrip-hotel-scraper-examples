@@ -1,0 +1,11 @@
+{
+  "search": "Jaipur",
+  "checkIn": "2027-03-05",
+  "checkOut": "2027-03-07",
+  "sortBy": "price_low_to_high",
+  "maxPrice": 3000,
+  "guestRating": [
+    "excellent"
+  ],
+  "maxItems": 40
+}

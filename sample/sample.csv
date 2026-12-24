@@ -1,0 +1,61 @@
+name,propertyType,starRating,reviewScore,reviewCount,roomType,breakfastIncluded,pricePerNight,taxesPerNight,totalPrice,originalPricePerNight,discountPercent,priceCurrency,freeCancellation,freeCancellationUntil,isSoldOut,destination,checkIn,checkOut,nights,scrapedAt
+Dimar Beach Hotel,Hotels,2.5,5,1,Standard Room,,1668,92,3520,1813,8,INR,False,,False,"Calangute, Goa, Goa, India",2027-02-19,2027-02-21,2,2026-12-23
+Super Townhouse Calangute Formerly Hotel Horizon,Hotels,3,4,271,Classic Double or Twin,False,1568,86,3308,1704,8,INR,True,2027-02-17,False,"Calangute, Goa, Goa, India",2027-02-19,2027-02-21,2,2026-12-23
+Ticlo Resorts,Resorts,3,3.5,320,Standard Room (A/C),,2930,160,6180,3184,8,INR,False,,False,"Calangute, Goa, Goa, India",2027-02-19,2027-02-21,2,2026-12-23
+Super Townhouse Calangute Formerly Hotel Horizon,Hotels,3,4,270,Classic,False,1036,57,2186,2845,63.6,INR,True,2027-02-18,False,"Calangute, Goa, Goa, India",2027-02-19,2027-02-21,2,2026-12-23
+Bloom Hotel – Calangute,Hotels,3,4.8,1139,Value Twin Room,False,3760,188,7896,4700,20,INR,True,2027-02-18,False,"Calangute, Goa, Goa, India",2027-02-19,2027-02-21,2,2026-12-23
+Via Kajal,Hotels,3,,,Deluxe Room,,6234,350,13168,6776,8,INR,True,2027-02-17,False,"Calangute, Goa, Goa, India",2027-02-19,2027-02-21,2,2026-12-23
+Fabhotel Prime Sarala Crown,Hotels,3,,,Premium Room,,3906,212,8236,4246,8,INR,True,2027-02-17,False,"Calangute, Goa, Goa, India",2027-02-19,2027-02-21,2,2026-12-23
+Blusalzz Collection Casa Onze Goa,Hotels,2.5,,,Deluxe Room,,3974,225,8398,4320,8,INR,True,2027-02-15,False,"Calangute, Goa, Goa, India",2027-02-19,2027-02-21,2,2026-12-23
+Sai Baga Junction,Guest Houses,,3.4,18,Standard Non AC Room,,1163,64,2454,1264,8,INR,True,2027-02-13,False,"Calangute, Goa, Goa, India",2027-02-19,2027-02-21,2,2026-12-23
+Rahi Coral Beach Resort,Resorts,3,3.1,213,Deluxe Room,,2117,140,4514,2301,8,INR,True,2027-02-15,False,"Calangute, Goa, Goa, India",2027-02-19,2027-02-21,2,2026-12-23
+The Mayfield Beach Resort And Spa Baga,Hotels,3,2,1,Premier City View Room,,2500,175,5350,2718,8,INR,True,2027-02-15,False,"Calangute, Goa, Goa, India",2027-02-19,2027-02-21,2,2026-12-23
+Olive Zip Calangute Mira By Embassy Group,Hotels,3,4.5,6,Standard Room,,2728,151,5758,2966,8,INR,True,2027-02-11,False,"Calangute, Goa, Goa, India",2027-02-19,2027-02-21,2,2026-12-23
+Lambana Resorts,Resorts,3,4.1,233,Executive Ac Room,False,4396,247,9286,5200,15.5,INR,False,,False,"Calangute, Goa, Goa, India",2027-02-19,2027-02-21,2,2026-12-23
+Super Hotel O Calangute Beach Road Formerly Crystal Holiday Homes,Hotels,3,4.5,29,Saver Double,False,877,48,1850,2407,63.6,INR,False,,False,"Calangute, Goa, Goa, India",2027-02-19,2027-02-21,2,2026-12-23
+Kyriad Prestige Goa By Mastiff,Hotels,4,4.4,1767,Superior Room with Balcony,,5377,438,11630,,,INR,True,2027-02-16,False,"Calangute, Goa, Goa, India",2027-02-19,2027-02-21,2,2026-12-23
+Hotel Capitol Square,Hotels,3,5,1,Standard Room,,565,38,1206,614,8,INR,True,2027-03-03,False,"jaipur,rajasthan,india",2027-03-05,2027-03-07,2,2026-12-23
+Hotel Roop Highlights,Hotels,2,4.3,27,Deluxe Room,True,798,45,1686,868,8.1,INR,False,,False,"jaipur,rajasthan,india",2027-03-05,2027-03-07,2,2026-12-23
+Super Collection O Iskcon Temple Mansarovar Formerly Chinar Inn,Hotels,4,4.2,40,Classic Room,False,847,46,1786,2327,63.6,INR,False,,False,"jaipur,rajasthan,india",2027-03-05,2027-03-07,2,2026-12-23
+Hotel O Radhaswami Nagar Formerly Chinnar,Hotels,3,4.8,46,Classic Room,False,899,50,1898,2470,63.6,INR,True,2027-03-04,False,"jaipur,rajasthan,india",2027-03-05,2027-03-07,2,2026-12-23
+Hotel Vichar Vimarsh,Hotels,2,4.2,4,Premium Family,,972,54,2052,1056,8,INR,True,2027-03-03,False,"jaipur,rajasthan,india",2027-03-05,2027-03-07,2,2026-12-23
+Super Collection O Kesar Crossway Jaipur Formerly Laxmi Palace,Hotels,3,4.7,40,Classic Room,False,974,53,2054,2674,63.6,INR,True,2027-03-04,False,"jaipur,rajasthan,india",2027-03-05,2027-03-07,2,2026-12-23
+The Pink Nest - Backpackers Abode,Guest Houses,3,4.3,105,Double Room with External Private Bathroom,,1016,58,2148,1104,8,INR,True,2027-03-03,False,"jaipur,rajasthan,india",2027-03-05,2027-03-07,2,2026-12-23
+Hammock Hostels - Jaipur,Hostels,3,4.5,49,Standard Room,,1059,59,2236,1151,8,INR,True,2027-03-01,False,"jaipur,rajasthan,india",2027-03-05,2027-03-07,2,2026-12-23
+The Velvet Stay,Hotels,2.5,4.4,2,Deluxe Room,,1115,61,2352,1212,8,INR,True,2027-03-03,False,"jaipur,rajasthan,india",2027-03-05,2027-03-07,2,2026-12-23
+Hotel Rk Palace Near Airport,Hotels,2.5,5,1,Deluxe Double Room,,1134,63,2394,1232,8,INR,False,,False,"jaipur,rajasthan,india",2027-03-05,2027-03-07,2,2026-12-23
+Hotel Narayan Vilas,Hotels,2.5,5,1,"Deluxe Single Room, Balcony, Mountain View",,1142,64,2412,1241,8,INR,False,,False,"jaipur,rajasthan,india",2027-03-05,2027-03-07,2,2026-12-23
+Hotel Anuvibha Malviya Nagar,Hotels,3,4.3,6,Deluxe AC Room,,1165,77,2484,1267,8.1,INR,True,2027-03-03,False,"jaipur,rajasthan,india",2027-03-05,2027-03-07,2,2026-12-23
+Super Collection O Amer Jaipur Formerly Khandaka Villa,Hotels,3,4.5,42,Classic Triple Room,False,1318,73,2782,1432,8,INR,True,2027-03-03,False,"jaipur,rajasthan,india",2027-03-05,2027-03-07,2,2026-12-23
+Treebo Fort Mountview Jalmahal,Hotels,3,5,18,Standard Room,,1322,67,2778,,,INR,True,2027-03-03,False,"jaipur,rajasthan,india",2027-03-05,2027-03-07,2,2026-12-23
+Hotel Grand Aana Inn,Hotels,3.5,4.5,2,Economy Double Room,,1390,72,2924,1440,3.5,INR,False,,False,"jaipur,rajasthan,india",2027-03-05,2027-03-07,2,2026-12-23
+Jaisamand Island Resort,Resorts,4,4.4,489,Deluxe Room,,9848,1980,23656,11000,10.5,INR,True,2027-03-09,False,"udaipur, rajasthan, india",2027-03-12,2027-03-14,2,2026-12-23
+"The Oberoi Udaivilas, Udaipur",Resorts,5,4.9,4313,Premier Room Twin,False,94500,17010,223020,,,INR,True,2027-02-10,False,"udaipur, rajasthan, india",2027-03-12,2027-03-14,2,2026-12-23
+The Cavalry - Abhay Niwas,Homestays,4,4.5,29,Budget Double or Twin Room,,2817,155,5944,3062,8,INR,True,2027-03-04,False,"udaipur, rajasthan, india",2027-03-12,2027-03-14,2,2026-12-23
+Castle Oodeypore A Boutique Stay,Hotels,5,4.9,49,Burj Room,False,10998,2333,26662,12960,15.1,INR,False,,False,"udaipur, rajasthan, india",2027-03-12,2027-03-14,2,2026-12-23
+Essentia Udaipur Luxury Resort And Spa,Resorts,5,4.9,430,Standard Room,False,6518,1440,15916,8000,18.5,INR,True,2027-03-09,False,"udaipur, rajasthan, india",2027-03-12,2027-03-14,2,2026-12-23
+"Tree Of Life Vantara Resort, Udaipur - A Taj Innercircle Resort",Resorts,5,4.6,472,Premium Garden View Room,True,8075,1530,19210,8500,5,INR,True,2027-03-05,False,"udaipur, rajasthan, india",2027-03-12,2027-03-14,2,2026-12-23
+Zone Connect By The Park Udaipur,Hotels,4,4.7,189,Connect Room,False,3475,201,7352,4899,29.1,INR,True,2027-03-10,False,"udaipur, rajasthan, india",2027-03-12,2027-03-14,2,2026-12-23
+Barliyas Heritage Boutique By Posada Hospitality,Hotels,4,4.2,110,Deluxe Double/Twin Room,False,4240,247,8974,8500,50.1,INR,True,2027-03-10,False,"udaipur, rajasthan, india",2027-03-12,2027-03-14,2,2026-12-23
+ECKO Premier Vibrant,Hotels,4,4.3,641,Classic Room,,6576,329,13810,,,INR,True,2027-03-10,False,"udaipur, rajasthan, india",2027-03-12,2027-03-14,2,2026-12-23
+Padmini Bagh Resort,Resorts,4,5,294,Heritage Grand Room,,6587,366,13906,7159,8,INR,True,2027-03-04,False,"udaipur, rajasthan, india",2027-03-12,2027-03-14,2,2026-12-23
+Howard Johnson By Wyndham Udaipur Roop Nagar,Hotels,4,4.9,1815,"1 King Bed, Mobility Accessible Room, Roll-In Shower, Non-Smoking",,10580,2070,25300,11500,8,INR,True,2027-03-10,False,"udaipur, rajasthan, india",2027-03-12,2027-03-14,2,2026-12-23
+Shree Kanak Udaipur,Hotels,4,4.9,706,Superior Room,False,3869,247,8232,7499,48.4,INR,False,,False,"udaipur, rajasthan, india",2027-03-12,2027-03-14,2,2026-12-23
+Aaram Mahal By Pachar Group,Hotels,4,4.5,105,Signature Twin Bed Room with Work Desk,False,7200,1440,17280,8000,10,INR,True,2027-03-09,False,"udaipur, rajasthan, india",2027-03-12,2027-03-14,2,2026-12-23
+Brahma Niwas - Best Lake View Hotel In Udaipur,Hotels,4,4.5,529,Imperial Room,False,8786,1854,21280,14300,38.6,INR,True,2027-03-05,False,"udaipur, rajasthan, india",2027-03-12,2027-03-14,2,2026-12-23
+The Jagat Hotel And Spa Udaipur,Hotels,4,4.5,15,Double Room,,4149,228,8754,4509,8,INR,True,2027-03-10,False,"udaipur, rajasthan, india",2027-03-12,2027-03-14,2,2026-12-23
+Hotel Le Derby Alma,Hotels,4,,781,Classic Double Room,False,287,85,1116,,,USD,True,2027-03-31,False,"eiffel tower, paris, france",2027-04-09,2027-04-12,3,2026-12-23
+Hotel Tour Eiffel,Hotels,2,,256,Double Room,,280,27,921,,,USD,True,2027-04-05,False,"eiffel tower, paris, france",2027-04-09,2027-04-12,3,2026-12-23
+Eiffel Trocadero,Hotels,4,4,285,Classic Double Room with Carpet or Tile Floor,,294,28,966,,,USD,False,,False,"eiffel tower, paris, france",2027-04-09,2027-04-12,3,2026-12-23
+Le Marquis Eiffel Hotel,Hotels,4,,326,Classic Room,False,212,63,825,,,USD,True,2026-12-21,False,"eiffel tower, paris, france",2027-04-09,2027-04-12,3,2026-12-23
+Mercure Paris Tour Eiffel Grenelle,Hotels,4,,823,Standard Room with Double Bed,,223,39,786,,,USD,False,,False,"eiffel tower, paris, france",2027-04-09,2027-04-12,3,2026-12-23
+Hotel La Bourdonnais,Hotels,4,,695,Classic Double Room,False,241,72,939,,,USD,True,2026-12-21,False,"eiffel tower, paris, france",2027-04-09,2027-04-12,3,2026-12-23
+Villa Des Ambassadeurs,Villas,3,,392,Standard Twin,,271,26,891,,,USD,False,,False,"eiffel tower, paris, france",2027-04-09,2027-04-12,3,2026-12-23
+Dupleix Hotel,Hotels,2,,,Double Room,,138,13,453,,,USD,True,2027-04-07,False,"eiffel tower, paris, france",2027-04-09,2027-04-12,3,2026-12-23
+Timhotel Tour Eiffel,Hotels,3,,768,Comfort Double Room,,139,13,456,,,USD,False,,False,"eiffel tower, paris, france",2027-04-09,2027-04-12,3,2026-12-23
+Grand Hotel Leveque,Hotels,3,,432,Classic Rooms,,288,28,948,,,USD,False,,False,"eiffel tower, paris, france",2027-04-09,2027-04-12,3,2026-12-23
+Hotel Malar,Hotels,3,,283,Standard Double,,198,19,651,,,USD,False,,False,"eiffel tower, paris, france",2027-04-09,2027-04-12,3,2026-12-23
+Hotel Garden Elysee,Hotels,4,,453,Double Room - Classic,,287,27,942,,,USD,True,2027-04-06,False,"eiffel tower, paris, france",2027-04-09,2027-04-12,3,2026-12-23
+Hotel Floride Etoile,Hotels,3,,501,Classic Twin Room,,225,22,741,,,USD,False,,False,"eiffel tower, paris, france",2027-04-09,2027-04-12,3,2026-12-23
+Hotel Etoile Trocadero,Hotels,3,,357,Superior Double or Twin Room,,277,26,909,,,USD,False,,False,"eiffel tower, paris, france",2027-04-09,2027-04-12,3,2026-12-23
+Hotel Le Hameau De Passy,Hotels,2,,290,Double,,216,21,711,,,USD,False,,False,"eiffel tower, paris, france",2027-04-09,2027-04-12,3,2026-12-23

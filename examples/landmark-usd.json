@@ -1,0 +1,9 @@
+{
+  "search": "Eiffel Tower",
+  "checkIn": "2027-04-09",
+  "checkOut": "2027-04-12",
+  "minPrice": 100,
+  "maxPrice": 300,
+  "currency": "USD",
+  "maxItems": 40
+}
